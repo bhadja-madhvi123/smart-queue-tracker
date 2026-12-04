@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Smart Queue & Wait-Time Tracker</title>
+        <link rel="stylesheet" href="style.css"/>
+
+    </head>
+    <body>
+        <div class="container">
+            <h1>Smart Queue Tracker</h1>
+            <p class="subtitle">Live Token & Estimated Wait-Time System</p>
+
+            <div class="stats">
+                <div class="card">
+                    <span>People in Queue</span>
+                    <h2 id="totalQueue">0</h2>
+
+                </div>
+                <div class="card">
+                    <span>Next Wait Time</span>
+                    <h2 id="nextWait">0 min</h2>
+                </div>
+            </div>
+            <form id="tokenForm" class="form-box">
+                <input type="text" id="customerName" placeholder="Enter Name" required />
+                <select id="serviceType">
+                    <option value="10">General Enquiry (10 min) </option>
+                    <option value="15">Consultation (15 min) </option>
+                    <option value="20">Document Verification (20 min) </option>
+                </select>
+                <button type="submit">Generate Token</button>
+            </form>
+
+            <div class="queue-header">
+                <h3>Active Queue</h3>
+                <button id="serveBtn" class="serve-btn">Serve Next</button>
+            </div>
+            <ul id="queueList" class="queue-list"></ul>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
